@@ -1,4 +1,5 @@
 Welcome to Minecraft's wiki for 1.11.2 We are going to be discussing stuff about Minecraft.
+
 1. MOBS
 
 2. ARMOR
