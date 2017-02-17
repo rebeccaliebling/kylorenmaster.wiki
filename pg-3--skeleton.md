@@ -4,7 +4,7 @@ Health: 20
 
 Weapon: Bow
 
-Variations: Stray
+Variations: Stray  Spider Jockey
 
 Classification: Hostile Night
 
