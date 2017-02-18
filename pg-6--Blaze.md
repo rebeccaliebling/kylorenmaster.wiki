@@ -2,9 +2,9 @@ Blaze
 
 Health: 20
 
-Damage: Contact: 4-9 Fireball: 5
+Damage: 4-9 5
 
-Weapon: Contact, and Fireball
+Weapon: Contact Fireball
 
 Classification: Nether Hostile
 
