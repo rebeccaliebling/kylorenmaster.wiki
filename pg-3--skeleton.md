@@ -7,7 +7,7 @@ Attack: 1 - 5
 
 Weapon: Bow
 
-Variations: Stray  Spider Jockey Wither Skeleton
+Variations: Stray  Spider Jockey Wither Skeleton Skeleton Rider
 
 Classification: Hostile Night
 
