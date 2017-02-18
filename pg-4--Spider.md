@@ -19,3 +19,5 @@ Spawn at night but will attack at low light
 Cave Spiders are found in mineshafts
 
 Cave Spiders have 12 HP
+
+Cave Spiders deal 2-3 damage and give the poison effect
