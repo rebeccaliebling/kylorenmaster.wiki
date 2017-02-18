@@ -1,1 +1,1 @@
-Welcome to the kylorenmaster wiki!
+Welcome to the kyloren wiki!
