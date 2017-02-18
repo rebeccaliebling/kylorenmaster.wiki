@@ -2,9 +2,12 @@ Zombie
 
 health: 20
 
+attack: 4
+
+
 Weapon: anything
 
-Variations: Zombie Pigman Husk Zombie Villagers Baby Zombie Chicken Jockey
+Variations: Zombie Pigman Husk Zombie Villagers Baby Zombie Chicken Jockey Giant
 
 Drops: Rotten Flesh
 
@@ -14,11 +17,13 @@ Fun Facts: Burns in day,
 
  Zombie Villagers can be different types,
 
- Husk gives you hunger
+ Husk gives you hunger and spawns in desert
 
  Baby Zombies can withstand the sun,
 
 chicken jockey is chicken + baby zombie
 
 You can cure a Zombie Villager by Potion of Weakness and Golden Apple
+
+Giant can only be spawned with a command block
 
