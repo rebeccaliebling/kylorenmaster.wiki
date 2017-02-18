@@ -2,6 +2,9 @@ Skeleton
 
 Health: 20
 
+Attack: 1 - 5
+
+
 Weapon: Bow
 
 Variations: Stray  Spider Jockey Wither Skeleton
