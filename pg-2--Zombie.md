@@ -27,4 +27,4 @@ You can cure a Zombie Villager by Potion of Weakness and Golden Apple
 
 Giant can only be spawned with a command block
 
-Giants have 100 hp and deal no damage
+Giants have 100 hp and deal 26-75 damage
