@@ -1,6 +1,6 @@
 Spider
 
-Health: 20
+Health: 16
 
 Attack: 2-3
 
