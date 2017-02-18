@@ -19,5 +19,5 @@ Strays fire arrows of slowness and spawn in snow biomes at night
 
 Wither Skeletons drop wither skulls and spawn in the nether near fortresses and have swords
 
-
+Skeleton Riders will randomly spawn in lightning storms 
 
