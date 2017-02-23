@@ -8,5 +8,7 @@ Welcome to Minecraft's wiki for 1.11.2. We are going to be discussing stuff abou
 
 4. WEAPONS
 
-5. COMMENT ON OTHER THINGS YOU MIGHT WANT TO SEE!
+5. DUNGEONS
+
+6. COMMENT ON OTHER THINGS YOU MIGHT WANT TO SEE!
 
